@@ -1,0 +1,6 @@
+{
+  "name": "StreamPure",
+  "description": "A modern, ultra-clean, 100% ad-free video streaming web application with a custom distraction-free HTML5 player, local and direct URL video support, and persistent libraries.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
